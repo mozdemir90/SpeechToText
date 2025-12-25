@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Audio files
+audio_files/*.wav
+audio_files/*.ogg
+audio_files/*.mp3
+audio_files/*.m4a
+
+# Output files
+outputs/*.json
+outputs/*.txt
+
+# Cache and models
+cache/
+*.pt
+*.pth
+*.ckpt
+*.mdl
+*.fst
+*.int
+*.ie
+*.dubm
+*.mat
+*.conf
+*.stats
+
+# Logs
+*.log
+web_app.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VOSK model (too large for git)
+vosk-model-small-tr-0.3/
+vosk-model-small-tr-0.3.zip
+
+# Temporary files
+*.tmp
+*.temp
+
